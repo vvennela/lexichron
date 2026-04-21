@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexichron"
+version = "0.1.0"
+description = "Chronology-oriented medical NER for cited medical timeline extraction."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "datasets>=2.19.0",
+  "faiss-cpu>=1.8.0",
+  "flashtext>=2.7",
+  "numpy>=1.26.0",
+  "openai>=1.40.0",
+  "python-dotenv>=1.0.0",
+  "safetensors>=0.4.3",
+  "scikit-learn>=1.4.0",
+  "sentence-transformers>=3.0.0",
+  "spacy>=3.7.0",
+  "torch>=2.2.0",
+  "tqdm>=4.66.0",
+  "transformers>=4.42.0"
+]
+
+[project.scripts]
+lexichron-build-dataset = "lexichron.dataset:main"
+lexichron-train = "lexichron.train:main"
+lexichron-infer = "lexichron.infer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated datasets, checkpoints, and model artifacts
+artifacts/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# Local secrets
+.env

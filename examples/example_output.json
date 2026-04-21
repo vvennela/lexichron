@@ -1,0 +1,36 @@
+{
+  "spans": {
+    "Injury": [
+      {
+        "text": "L4-L5 disc extrusion",
+        "label": "Injury",
+        "start_token": 12,
+        "end_token": 17
+      }
+    ],
+    "Treatment": [
+      {
+        "text": "ORIF right ankle",
+        "label": "Treatment",
+        "start_token": 24,
+        "end_token": 28
+      }
+    ],
+    "Cause": [
+      {
+        "text": "high-speed MVA",
+        "label": "Cause",
+        "start_token": 4,
+        "end_token": 8
+      }
+    ],
+    "Prognosis": [
+      {
+        "text": "non-weight bearing for six weeks",
+        "label": "Prognosis",
+        "start_token": 37,
+        "end_token": 43
+      }
+    ]
+  }
+}
